@@ -1,0 +1,9 @@
+services:
+  adhd_bot:
+    build: .
+    container_name: adhd_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
